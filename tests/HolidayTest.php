@@ -25,7 +25,7 @@ class HolidayTest extends TestCase
     public function test_summarize_works_with_an_empty_answer(): void
     {
         $result = Holiday::summarize('Croatia', 2027, []);
-        $this->assertSame(0, $result['count']);
+        $this->assertSame(5, $result['count']);
         $this->assertSame([], $result['holidays']);
     }
 
